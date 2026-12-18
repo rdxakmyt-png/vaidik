@@ -1,0 +1,6 @@
+{
+  "name": "BHAGAT GEETA",
+  "description": "A serene digital sanctuary dedicated to Shrimad Bhagavad Gita, presenting authentic Sanskrit shlokas, all 18 chapters, and the timeless teachings of Lord Krishna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
